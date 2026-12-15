@@ -1,0 +1,59 @@
+{
+  "name": "dsh-qqbot-hot",
+  "version": "2.0.0",
+  "description": "QQ 机器人单聊/群聊热搜插件：发「热搜」或点名平台（抖音、B站、微博、头条、谷歌、百度），插件作为 MCP 客户端调用 okdata 取热榜，以 Markdown 回复排名与标题超链接。",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.3.0"
+  },
+  "peerDependencies": {
+    "@tencent-connect/dsh-qqbot": ">=0.5.0"
+  },
+  "peerDependenciesMeta": {
+    "@tencent-connect/dsh-qqbot": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "qqbot",
+    "qq",
+    "hot-search",
+    "trending",
+    "okdata",
+    "mcp"
+  ],
+  "license": "MIT"
+}

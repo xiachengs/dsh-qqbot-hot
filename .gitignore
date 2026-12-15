@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# 本地密钥与运行态，绝不入库
+.env
+.env.*
+hot-search.json
+hot-search-state.json
+*.key
+百度api-key.md
+okdata.md
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "QQ hot search board",
+    "description": "One-to-one and group hot search for the QQ bot: when a user sends \"热搜\", \"热榜\", \"热点\", or names a platform such as \"抖音热搜\", \"B站热榜\", \"微博热搜\", \"头条热搜\", or \"谷歌热搜\", the plugin reads that board through okdata's MCP service and replies in Markdown with ranks and linked titles. With no platform named it shows Baidu hot search. The okdata API key, result count (up to 50), Google region, and the direct-message and group switches are all in Settings → QQ hot search board. Each request is billed per call, about $0.0025 for most platforms and $0.012 for Google. It does nothing without an enabled @tencent-connect/dsh-qqbot."
+  }
+}

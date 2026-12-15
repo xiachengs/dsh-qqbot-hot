@@ -1,0 +1,20 @@
+# dsh-qqbot-hot bundle patch
+#
+# 单聊 / 群聊「热搜」「抖音热搜」等关键词 → okdata MCP 服务取热榜 → Markdown 回复。
+# 插件本体即 MCP 客户端（Streamable HTTP），不再调用百度千帆接口，也不使用本地缓存。
+# 运行时的 Key、条数、谷歌地区、单聊/群聊开关可在「设置 → QQ 热搜榜」里改，
+# 改动写入 ~/.dsh-qqbot/hot-search.json，无需重启引擎。
+- insert:
+    - id: qqbot-hot
+      name: 'dsh-qqbot-hot'
+      config:
+        enabled: true
+        groupEnabled: true
+        # 不要把真实 Key 写进仓库。填法二选一：
+        #   1) 设置 → QQ 热搜榜 里填（写入 ~/.dsh-qqbot/hot-search.json，不入库）
+        #   2) 环境变量 OKDATA_API_KEY
+        okdataApiKey: ''
+        count: 10
+        googleCountry: US
+        mcpUrl: 'https://api.okdata.online/mcp'
+        timeoutMs: 30000
