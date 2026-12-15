@@ -55,5 +55,8 @@
     "okdata",
     "mcp"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/xiachengs/dsh-qqbot-hot.git" },
+  "homepage": "https://github.com/xiachengs/dsh-qqbot-hot#readme",
+  "bugs": { "url": "https://github.com/xiachengs/dsh-qqbot-hot/issues" }
 }
